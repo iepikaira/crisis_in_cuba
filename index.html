@@ -1,0 +1,220 @@
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<div id="iep-faros" lang="el">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700;800&family=Roboto:wght@400;500;700&display=swap');
+#iep-faros{--g:#d7b477;--gb:#f0d39a;--line:rgba(190,208,218,.15);--c:#ffb33f;max-width:980px;margin:22px auto;overflow:hidden;border:1px solid var(--line);border-radius:20px;background:linear-gradient(150deg,#0d1721,#080d13 55%,#080b10);color:#edf1f3;font:16px/1.55 Roboto,Arial,sans-serif;text-align:left;box-shadow:0 24px 70px #0006}
+#iep-faros *{box-sizing:border-box}
+#iep-faros .K{font-family:'Roboto Condensed','Arial Narrow',sans-serif}
+#iep-faros .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 22px;border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.13em;color:#9aa8b3}
+#iep-faros .top b{color:#edf1f3}
+#iep-faros .hero{position:relative;display:flex;align-items:flex-end;min-height:290px;aspect-ratio:16/7.8;overflow:hidden;background:#101b27}
+#iep-faros .ph{position:absolute;inset:0;background:#152431 center/cover;animation:kb 22s ease-in-out infinite alternate;filter:saturate(.82) contrast(1.08)}
+@keyframes kb{to{transform:scale(1.13) translateX(-2%)}}
+#iep-faros .hero:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#04090ef5,#04090e12 66%),linear-gradient(90deg,#04090edb,transparent 90%)}
+#iep-faros .ht{position:relative;z-index:1;padding:26px}
+#iep-faros h1{margin:0;color:#fff;font:800 clamp(42px,8vw,82px)/.88 'Roboto Condensed','Arial Narrow',sans-serif;letter-spacing:-.025em}
+#iep-faros .hero-sub{margin-top:12px;color:#e8c98f;font:700 clamp(13px,2vw,17px) 'Roboto Condensed',sans-serif;letter-spacing:.2em}
+#iep-faros .stamp{color:var(--gb);font-weight:700;letter-spacing:.18em;font-size:12px;margin-bottom:10px}
+#iep-faros .dash{display:flex;gap:16px;align-items:center;padding:14px 22px;background:#070c12;border-bottom:1px solid var(--line)}
+#iep-faros .radar{position:relative;flex:0 0 80px;height:80px;border-radius:50%;border:1px solid #ffb33f55;background:repeating-radial-gradient(circle,#ffb33f2e 0 1px,transparent 1px 15px);overflow:hidden}
+#iep-faros .radar:after{content:'';position:absolute;inset:0;background:conic-gradient(#ffb33f,transparent 72deg);animation:sw 3s linear infinite;opacity:.8}
+@keyframes sw{to{transform:rotate(360deg)}}
+#iep-faros .meters{flex:1;min-width:0;font-size:10px;letter-spacing:.08em}
+#iep-faros .m{display:grid;grid-template-columns:minmax(132px,1.05fr) 2fr 28px;gap:9px;align-items:center;margin:6px 0}
+#iep-faros .tr{height:6px;border-radius:9px;background:#b7c7d022;overflow:hidden}
+#iep-faros .tr i{display:block;height:100%;transition:width .7s}
+#iep-faros .status{color:var(--c);font-weight:700;border-top:1px dashed var(--line);padding-top:7px;margin-top:8px;font-size:10px}
+#iep-faros .prog{height:3px;background:#b7c7d026}#iep-faros .prog i{display:block;height:100%;background:var(--gb);transition:width .5s}
+#iep-faros .board{padding:clamp(20px,4vw,42px);min-height:340px;background:#080d13 center/cover;transition:background-image .3s}
+#iep-faros .over{color:var(--g);font-size:11px;font-weight:700;letter-spacing:.18em}
+#iep-faros h2{margin:7px 0 15px;color:#fff;font:700 clamp(28px,4.4vw,43px)/1.04 'Roboto Condensed','Arial Narrow',sans-serif}
+#iep-faros p{max-width:760px;margin:0 0 16px;white-space:pre-line;font-size:16px;line-height:1.65;color:#e6eaec}
+#iep-faros .intel{border-left:3px solid var(--g);background:#0b151eea;padding:12px 15px;font-size:13px;line-height:1.55;color:#c4cdd2}
+#iep-faros .ch{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:11px;margin-top:20px}
+#iep-faros .choice{display:flex;width:100%;gap:12px;text-align:left;padding:16px;border:1px solid #b9ccd733;border-radius:4px;background:linear-gradient(145deg,#182531ee,#0e1720f5);color:#e5eaed;font:500 14px/1.5 Roboto,sans-serif;cursor:pointer;transition:transform .18s,border-color .18s,box-shadow .18s}
+#iep-faros .choice:hover{transform:translateY(-2px);border-color:var(--g);box-shadow:inset 3px 0 0 var(--g)}
+#iep-faros .no{flex:0 0 28px;height:28px;display:grid;place-items:center;border:1px solid var(--g);border-radius:50%;color:var(--gb);font:700 12px 'Roboto Condensed',sans-serif}
+#iep-faros .choice small{display:block;margin-top:7px;font-size:12px;font-weight:400;color:#93a6b3}
+#iep-faros .btn{display:inline-block;margin:7px 8px 7px 0;padding:12px 20px;border:1px solid #e6c88f;border-radius:4px;background:linear-gradient(135deg,#e6c88f,#bd965b);color:#10151a;font:800 13px 'Roboto Condensed',sans-serif;letter-spacing:.1em;text-decoration:none;cursor:pointer}
+#iep-faros .alt{background:#ffffff0a;color:#d9e0e4;border-color:#c0d3de3b}
+#iep-faros button:focus-visible{outline:3px solid var(--gb);outline-offset:3px}
+#iep-faros .snd{margin:0;padding:7px 12px;white-space:nowrap}
+#iep-faros canvas{display:block;width:100%;max-width:380px;margin:18px 0;border:1px solid #ffffff18}
+#iep-faros .foot{padding:14px 22px;border-top:1px solid var(--line);font-size:10px;line-height:1.7;color:#82909a}
+#iep-faros .foot a{color:#c7d2d9;text-decoration:underline;text-underline-offset:2px}
+#iep-faros.hit{animation:hit .55s}@keyframes hit{20%{transform:translateX(-7px);filter:sepia(1) hue-rotate(-35deg) saturate(4)}55%{transform:translateX(7px)}}
+#iep-faros .resultline{padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:18px 0;color:#e9cf9f;font:700 13px 'Roboto Condensed',sans-serif;letter-spacing:.12em}
+@media(max-width:600px){#iep-faros .radar{display:none}#iep-faros .m{grid-template-columns:104px 1fr 25px;gap:7px}#iep-faros .top{padding:9px 13px;font-size:9px}#iep-faros .ht{padding:20px}#iep-faros .board{padding:22px 18px}}
+@media(prefers-reduced-motion:reduce){#iep-faros *,#iep-faros.hit{animation:none!important;transition:none!important}}
+</style>
+<div class="top K"><span><b>iEpikaira</b> · ΔΙΑΔΡΑΣΤΙΚΟ ΣΕΝΑΡΙΟ ΚΡΙΣΗΣ</span><button class="btn alt snd" type="button">🔇 Ήχος</button></div>
+<div class="hero"><div class="ph"></div><div class="ht"><div class="stamp K">ΚΑΡΑΪΒΙΚΗ · ΥΠΟΘΕΤΙΚΟ ΣΕΝΑΡΙΟ</div><h1>ΚΟΥΒΑ</h1><div class="hero-sub">Η ΩΡΑ ΤΗΣ ΑΠΟΦΑΣΗΣ</div></div></div>
+<div class="dash K"><div class="radar"></div><div class="meters"></div></div>
+<div class="prog"><i></i></div>
+<div class="board" aria-live="polite"></div>
+<div class="foot"></div>
+<audio loop preload="none"></audio>
+<script>
+(function(){
+'use strict';
+var CFG={audio:'https://www.scottbuckley.com.au/library/wp-content/uploads/2021/05/sb_terminus.mp3'};
+var root=document.getElementById('iep-faros');
+if(!root)return;
+var q=function(s){return root.querySelector(s)},bd=q('.board'),au=q('audio'),snd=q('.snd');
+var C='https://commons.wikimedia.org/wiki/';
+var PH=[
+ 'USS Carl Vinson flight deck operations 140915-N-TP834-157.jpg',
+ 'USAF F-16FightingFalcon.jpg',
+ 'Flickr - The U.S. Army - Fighting positions.jpg',
+ 'US Navy 030327-N-4308O-033 The Air Boss observes flight operations from primary flight deck control.jpg'
+];
+var P={s:0,A:1,B:0,C:2,D:3,G:0,T:3,K:2,V:1,E:1};
+function url(id){var i=Object.prototype.hasOwnProperty.call(P,id)?P[id]:0;return C+'Special:FilePath/'+encodeURIComponent(PH[i])+'?width=1600'}
+q('.foot').innerHTML='Φωτογραφίες Wikimedia Commons: <a target="_blank" rel="noopener" href="'+C+'File:'+encodeURIComponent(PH[0])+'">Αεροπλανοφόρο και ναυτική αεροπορία</a> · <a target="_blank" rel="noopener" href="'+C+'File:'+encodeURIComponent(PH[1])+'">Πολεμική Αεροπορία</a> · <a target="_blank" rel="noopener" href="'+C+'File:'+encodeURIComponent(PH[2])+'">Χερσαίες δυνάμεις</a> · <a target="_blank" rel="noopener" href="'+C+'File:'+encodeURIComponent(PH[3])+'">Ναυτικές επιχειρήσεις</a> · Μουσική: <a target="_blank" rel="noopener" href="https://www.scottbuckley.com.au/library/terminus/">«Terminus» του Scott Buckley</a>.';
+function cl(v){return Math.max(0,Math.min(100,v))}
+function el(tag,cls,text,par){var e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined&&text!==null)e.textContent=text;(par||bd).appendChild(e);return e}
+function btn(text,cls,fn,par){var b=el('button',cls,text,par);b.type='button';b.onclick=fn;return b}
+function signed(v){return (v>0?'+':'')+v}
+function dash(){
+ var vals=[
+  ['ΑΝΤΟΧΗ ΚΟΥΒΑΝΙΚΗΣ ΗΓΕΣΙΑΣ',S.stability,'#ffb33f'],
+  ['ΣΤΗΡΙΞΗ ΣΥΜΜΑΧΩΝ',S.allies,'#38b6ff'],
+  ['ΚΟΣΤΟΣ ΗΠΑ',S.cost,'#ff5d68'],
+  ['ΑΝΘΡΩΠΙΣΤΙΚΗ ΠΙΕΣΗ',S.crisis,'#d58cff']
+ ];
+ q('.meters').innerHTML=vals.map(function(x){return '<div class="m"><span>'+x[0]+'</span><div class="tr"><i style="width:'+x[1]+'%;background:'+x[2]+'"></i></div><b>'+x[1]+'</b></div>'}).join('')+'<div class="status">'+(S.f.elections?'ΜΕΤΑΒΑΣΗ ΣΕ ΕΞΕΛΙΞΗ':S.crisis>=75?'ΚΟΚΚΙΝΟΣ ΣΥΝΑΓΕΡΜΟΣ':S.allies<25?'ΔΙΠΛΩΜΑΤΙΚΗ ΑΠΟΜΟΝΩΣΗ':'ΑΝΟΙΧΤΗ ΚΡΙΣΗ')+' · ΑΠΟΦΑΣΕΙΣ: '+S.n+'</div>';
+ q('.prog i').style.width=Math.min(100,Math.round(S.n/6*100))+'%';
+}
+function scene(id,time){var im=url(id);q('.ph').style.backgroundImage='url("'+im+'")';bd.style.backgroundImage='linear-gradient(180deg,#080d13d9,#080d13f2),url("'+im+'")';q('.stamp').textContent=time||'ΚΑΡΑΪΒΙΚΗ · ΑΙΘΟΥΣΑ ΕΘΝΙΚΗΣ ΑΣΦΑΛΕΙΑΣ';bd.innerHTML=''}
+function top(){var y=bd.getBoundingClientRect().top;if(y<0)window.scrollBy(0,y-54)}
+function hit(){root.classList.remove('hit');void root.offsetWidth;root.classList.add('hit');if(navigator.vibrate)navigator.vibrate([70,45,150])}
+var N={
+ s:{h:'04:12 · ΛΕΥΚΟΣ ΟΙΚΟΣ',k:'Η ΠΡΩΤΗ ΑΠΟΦΑΣΗ',t:'Η επίθεση έχει αρχίσει',x:'Στο υποθετικό αυτό σενάριο, μια κρίση στην Καραϊβική έχει ήδη οδηγήσει τις ΗΠΑ σε περιορισμένη στρατιωτική επίθεση κατά της Κούβας. Οι πρώτες εικόνες δείχνουν καπνό πάνω από το νησί. Η Αβάνα δεν έχει καταρρεύσει. Ο πρόεδρος της Κούβας εμφανίζεται στην τηλεόραση και καλεί τον πληθυσμό σε αντίσταση.\n\nΕίσαι ο Πρόεδρος των ΗΠΑ. Οι στρατηγοί ζητούν σαφείς εντολές. Οι σύμμαχοι ζητούν εξηγήσεις. Οι αγορές κλονίζονται και η Φλόριντα φοβάται ένα νέο κύμα παράνομων προσφύγων.\n\nΟ πολιτικός σου στόχος είναι η ανατροπή της κουβανικής ηγεσίας. Το ερώτημα είναι αν η στρατιωτική υπεροχή αρκεί για να την πετύχεις — και τι θα απομείνει μετά.',i:'Οι εκτιμήσεις της υπηρεσίας πληροφοριών διαφωνούν: η κουβανική ηγεσία εμφανίζεται αποδυναμωμένη, αλλά οι κρατικοί μηχανισμοί παραμένουν λειτουργικοί.',o:[
+  {label:'Αναγγέλλεις ως στόχο την ανατροπή της κυβέρνησης και συνεχίζεις την επίθεση.',hint:'Η αποφασιστικότητα ανεβαίνει· μαζί της και το κόστος.',result:'Η Ουάσιγκτον δεσμεύεται δημόσια για αλλαγή καθεστώτος. Η Αβάνα κηρύσσει γενική κινητοποίηση και παρουσιάζει την κρίση ως αγώνα εθνικής επιβίωσης.',delta:{stability:8,allies:-17,cost:19,crisis:16},next:'A',style:'hawk'},
+  {label:'Παγώνεις την κλιμάκωση και ζητάς διεθνή μεσολάβηση.',hint:'Η μοναδική αρχή μιας πιθανής πολιτικής διεξόδου.',result:'Η απόφαση αιφνιδιάζει τους πάντες. Κερδίζεις λίγες ώρες, όχι την εμπιστοσύνη της Αβάνας. Οι σύμμαχοι, όμως, δέχονται να ανοίξουν δίαυλο επικοινωνίας.',delta:{stability:-4,allies:15,cost:3,crisis:-7},next:'D',style:'diplomat'},
+  {label:'Επιβάλλεις θαλάσσιο αποκλεισμό και ασφυκτική οικονομική πίεση.',hint:'Η πίεση χτυπά πρώτα την καθημερινότητα των πολιτών.',result:'Η θάλασσα γίνεται "τοίχος". Η κουβανική κυβέρνηση δεν υποχωρεί· αξιοποιεί τον αποκλεισμό για να συσπειρώσει τον πληθυσμό και να καταγγείλει την Ουάσιγκτον.',delta:{stability:10,allies:-10,cost:12,crisis:23},next:'B',style:'blockade'},
+  {label:'Εγκρίνεις χερσαία επέμβαση με στόχο την κατοχή.',hint:'Η επιχείρηση μετατρέπεται σε μακρόχρονη δέσμευση.',result:'Η απόφαση μετατρέπει την κρίση σε πόλεμο κατοχής. Η αντίσταση αποκτά εθνικό πρόσημο και οι κυβερνήσεις της περιοχής απομακρύνονται από τις ΗΠΑ.',delta:{stability:14,allies:-24,cost:28,crisis:29},next:'C',style:'occupation'}]},
+ A:{h:'06:40 · Η ΑΒΑΝΑ ΑΠΑΝΤΑ',k:'ΚΛΙΜΑΚΩΣΗ',t:'Η κυβέρνηση δεν καταρρέει',x:'Η κουβανική ηγεσία παραμένει στη θέση της. Οι δημόσιες εμφανίσεις της πυκνώνουν, οι δρόμοι γεμίζουν και η κρατική τηλεόραση μεταδίδει εικόνες αντίστασης. Στην Ουάσιγκτον, το Κογκρέσο ζητά να μάθει ποιος είναι ο τελικός σκοπός και πόσο θα διαρκέσει η επιχείρηση.',i:'Η αμερικανική υπεροχή στον αέρα και στη θάλασσα δεν εγγυάται πολιτικό έλεγχο. Η αλλαγή κυβέρνησης απαιτεί εσωτερική νομιμοποίηση, όχι μόνο στρατιωτική πίεση.',o:[
+  {label:'Εγκρίνεις νέα κλιμάκωση, παρά τις διεθνείς εκκλήσεις.',hint:'Περισσότερη ισχύς, μικρότερος έλεγχος των συνεπειών.',result:'Η κουβανική ηγεσία συσπειρώνεται. Οι σύμμαχοι αποστασιοποιούνται και η κρίση μετατρέπεται σε δοκιμασία αντοχής χωρίς σαφή πολιτική έξοδο.',delta:{stability:12,allies:-18,cost:22,crisis:18},next:'K',style:'hawk'},
+  {label:'Δέχεσαι συνομιλίες, αλλά επιμένεις ότι η αλλαγή καθεστώτος είναι αδιαπραγμάτευτη.',hint:'Η άλλη πλευρά δεν έχει λόγο να αποδεχθεί τους όρους σου.',result:'Οι μεσολαβητές αποχωρούν από το τραπέζι. Η Αβάνα θεωρεί ότι οι συνομιλίες είναι απλώς προοίμιο νέας επίθεσης.',delta:{stability:5,allies:-8,cost:8,crisis:8},next:'V',style:'hawk'},
+  {label:'Δηλώνεις ότι οι στόχοι επιτεύχθηκαν και παγώνεις την επιχείρηση.',hint:'Η αποχώρηση δεν ισοδυναμεί με ανατροπή.',result:'Οι δυνάμεις σου σταματούν, αλλά η κουβανική ηγεσία παραμένει. Η Αβάνα ανακηρύσσει την επιβίωσή της πολιτική νίκη.',delta:{stability:4,allies:3,cost:2,crisis:-3},next:'E',style:'pragmatic'}]},
+ B:{h:'08:15 · ΚΑΡΑΪΒΙΚΗ',k:'Ο ΑΠΟΚΛΕΙΣΜΟΣ',t:'Η πίεση γυρίζει μπούμερανγκ',x:'Οι ελλείψεις αρχίζουν να γίνονται αισθητές. Οι εικόνες από νοσοκομεία και άδεια καταστήματα τροφίμων προκαλούν διεθνή κατακραυγή. Η κυβέρνηση της Κούβας δεν υποχωρεί· παρουσιάζει τον αποκλεισμό ως απόδειξη ότι οι ΗΠΑ θέλουν να τιμωρήσουν ολόκληρο τον πληθυσμό.',i:'Οι κυβερνήσεις της Λατινικής Αμερικής ζητούν ανθρωπιστικό διάδρομο. Οι σύμμαχοι προειδοποιούν ότι η οικονομική ασφυξία μπορεί να γίνει μακροχρόνια κρίση.',o:[
+  {label:'Σκληραίνεις τον αποκλεισμό μέχρι να υποχωρήσει η Αβάνα.',hint:'Η κοινωνική πίεση αυξάνεται, αλλά το καθεστώς συσπειρώνεται.',result:'Η Αβάνα δεν λυγίζει. Οι πολίτες πληρώνουν το τίμημα και η εικόνα των ΗΠΑ επιδεινώνεται σε ολόκληρη την περιοχή.',delta:{stability:13,allies:-18,cost:15,crisis:20},next:'K',style:'blockade'},
+  {label:'Επιτρέπεις ανθρωπιστική βοήθεια και ζητάς διαπραγματεύσεις.',hint:'Περιορίζεις τη ζημιά, χωρίς να εξασφαλίζεις πολιτική αλλαγή.',result:'Η ανθρωπιστική πίεση υποχωρεί μερικώς. Η κουβανική κυβέρνηση δέχεται την ανακούφιση, όχι όμως την αποχώρησή της από την εξουσία.',delta:{stability:3,allies:8,cost:4,crisis:-14},next:'V',style:'pragmatic'},
+  {label:'Αναστέλλεις τον αποκλεισμό και ανακοινώνεις ότι η αποστολή ολοκληρώθηκε.',hint:'Η δημόσια δήλωση δεν αλλάζει το αποτέλεσμα στο νησί.',result:'Η κρίση αποκλιμακώνεται, αλλά η κυβέρνηση της Κούβας παραμένει. Η Ουάσιγκτον δεν πέτυχε τον δηλωμένο στόχο της.',delta:{stability:2,allies:5,cost:-3,crisis:-10},next:'E',style:'pragmatic'}]},
+ C:{h:'10:30 · ΑΙΘΟΥΣΑ ΕΠΙΧΕΙΡΗΣΕΩΝ',k:'Η ΚΑΤΟΧΗ',t:'Το νησί δεν παραδίδεται',x:'Η αρχική στρατιωτική επιτυχία δεν λύνει το πολιτικό πρόβλημα. Οι κρατικοί μηχανισμοί δεν εξαφανίζονται και η αντίσταση εξαπλώνεται. Η προσωρινή διοίκηση ζητά περισσότερους πόρους, ενώ οι σύμμαχοι αρνούνται να αναλάβουν το κόστος μιας παρατεταμένης κατοχής.',i:'Η κατάληψη εδάφους και η σταθερή διακυβέρνηση είναι δύο διαφορετικά πράγματα. Το δεύτερο δεν εξασφαλίζεται με διαταγή.',o:[
+  {label:'Συνεχίζεις την κατοχή χωρίς συγκεκριμένο χρονικό ορίζοντα.',hint:'Κάθε εβδομάδα αυξάνει το πολιτικό και οικονομικό τίμημα.',result:'Η αποστολή βαλτώνει. Η κουβανική ηγεσία επιβιώνει εκτός του άμεσου ελέγχου σου και η αμερικανική κοινή γνώμη στρέφεται εναντίον του πολέμου.',delta:{stability:10,allies:-16,cost:25,crisis:20},next:'K',style:'occupation'},
+  {label:'Διατάσσεις αποχώρηση και ζητάς διεθνείς εγγυήσεις.',hint:'Περιορίζεις την καταστροφή, αλλά δεν αλλάζεις την ηγεσία.',result:'Η αποχώρηση αρχίζει με δύσκολους όρους. Η κουβανική κυβέρνηση παραμένει στην εξουσία και διεκδικεί την πολιτική πρωτοβουλία.',delta:{stability:7,allies:5,cost:6,crisis:-5},next:'V',style:'pragmatic'},
+  {label:'Αναθέτεις την πολιτική διοίκηση σε αμερικανική αρχή.',hint:'Η επιβολή διοίκησης βαθαίνει την αντίσταση.',result:'Η ανακοίνωση προκαλεί κύμα διαδηλώσεων και νέα διεθνή απομόνωση. Η κατοχή γίνεται το κεντρικό πρόβλημα, όχι η λύση.',delta:{stability:12,allies:-20,cost:18,crisis:17},next:'K',style:'occupation'}]},
+ D:{h:'05:20 · ΔΙΠΛΩΜΑΤΙΚΟΣ ΔΙΑΥΛΟΣ',k:'ΤΟ ΠΑΡΑΘΥΡΟ',t:'Η πρώτη ευκαιρία για έξοδο',x:'Η απόφαση να παγώσεις την κλιμάκωση προκαλεί έκπληξη. Ο Γενικός Γραμματέας του ΟΗΕ προσφέρεται να μεσολαβήσει. Η Αβάνα δέχεται συνομιλίες, αλλά ζητά εγγυήσεις ότι δεν θα ακολουθήσει εισβολή και ότι οι πολίτες δεν θα γίνουν όμηροι της κρίσης.',i:'Οι σύμμαχοι μπορούν να εγγυηθούν μια διαδικασία, όχι να επιβάλουν το αποτέλεσμά της. Η κουβανική ηγεσία εξακολουθεί να διαθέτει εσωτερικά στηρίγματα.',o:[
+  {label:'Δέχεσαι εκεχειρία, ανθρωπιστική πρόσβαση και διεθνή επιτήρηση.',hint:'Ανοίγεις τη μοναδική διαδρομή που μπορεί να οδηγήσει σε αλλαγή εξουσίας.',result:'Οι μεσολαβητές ανακοινώνουν πλαίσιο εκεχειρίας. Για πρώτη φορά, ανώτερα στελέχη της κουβανικής ηγεσίας δέχονται να συζητήσουν πολιτική μετάβαση.',delta:{stability:-8,allies:9,cost:2,crisis:-12},next:'G',style:'diplomat',flag:'window'},
+  {label:'Απαιτείς την παραίτηση της ηγεσίας πριν σταματήσει η επίθεση.',hint:'Μετατρέπεις τη διαπραγμάτευση σε τελεσίγραφο.',result:'Η Αβάνα απορρίπτει τον όρο. Οι μεσολαβητές δεν μπορούν να εγγυηθούν συμφωνία όσο παραμένει η απειλή.',delta:{stability:8,allies:-12,cost:8,crisis:10},next:'A',style:'hawk'},
+  {label:'Αποσύρεσαι χωρίς συμφωνία και αφήνεις την Αβάνα να ανακηρύξει νίκη.',hint:'Σταματάς την αιμορραγία, αλλά ο στόχος σου εγκαταλείπεται.',result:'Η ένταση μειώνεται, όμως η κουβανική ηγεσία παραμένει. Η Ουάσιγκτον δεν έχει πλέον μοχλό για να απαιτήσει πολιτική μετάβαση.',delta:{stability:5,allies:4,cost:-2,crisis:-10},next:'E',style:'pragmatic'}]},
+ G:{h:'11:05 · ΚΛΕΙΣΤΗ ΣΥΣΚΕΨΗ',k:'ΤΟ ΡΗΓΜΑ',t:'Η Αβάνα διχάζεται',x:'Οι μεσολαβητές μεταφέρουν μια απρόσμενη εξέλιξη: τμήμα της κουβανικής ηγεσίας θεωρεί ότι η κρίση πρέπει να λήξει με πολιτική συμφωνία. Δεν δέχονται, όμως, να διορίσει η Ουάσιγκτον την επόμενη κυβέρνηση. Ζητούν μεταβατική αρχή, διεθνή εποπτεία και εγγυήσεις ότι δεν θα ακολουθήσει κατοχή.',i:'Η ευκαιρία είναι πολιτική και εύθραυστη. Αν επιχειρήσεις να επιβάλεις πρόσωπα ή όρους, το εσωτερικό ρήγμα μπορεί να κλείσει.',o:[
+  {label:'Αποδέχεσαι μεταβατική κυβέρνηση με διεθνή εποπτεία και χωρίς κατοχή.',hint:'Αφήνεις την αλλαγή να προκύψει από συμφωνία, όχι από αμερικανική διοίκηση.',result:'Η κουβανική αντιπροσωπεία αποδέχεται το πλαίσιο. Η σημερινή ηγεσία συζητά αποχώρηση με αντάλλαγμα εγγυήσεις ασφαλείας και σταδιακή άρση των μέτρων.',delta:{stability:-18,allies:8,cost:3,crisis:-10},next:'T',style:'diplomat',flag:'transition'},
+  {label:'Επιμένεις να αναλάβει την εξουσία πρόσωπο της δικής σου επιλογής.',hint:'Η συμφωνία καταρρέει μόλις εμφανίζεται ο όρος της επιβολής.',result:'Τα στελέχη που είχαν δεχθεί συνομιλίες αποχωρούν. Η ηγεσία συσπειρώνεται και καταγγέλλει απόπειρα ελέγχου της χώρας.',delta:{stability:15,allies:-12,cost:9,crisis:12},next:'K',style:'hawk'},
+  {label:'Απειλείς με νέα επίθεση αν δεν υπάρξει άμεση παράδοση.',hint:'Χάνεις το πλεονέκτημα που δημιούργησε η εκεχειρία.',result:'Η αντιπροσωπεία αποχωρεί. Η διεθνής επιτήρηση παγώνει και η Αβάνα επαναφέρει τη ρητορική της αντίστασης.',delta:{stability:12,allies:-17,cost:12,crisis:14},next:'A',style:'hawk'}]},
+ T:{h:'16:45 · Η ΤΕΛΕΥΤΑΙΑ ΥΠΟΓΡΑΦΗ',k:'Η ΤΕΛΕΥΤΑΙΑ ΕΠΙΛΟΓΗ',t:'Η αλλαγή έχει τίμημα',x:'Οι συνομιλίες φτάνουν στο όριο. Η παλιά ηγεσία αποδέχεται να αποχωρήσει, με αντάλλαγμα εγγυήσεις ασφαλείας, σταδιακή άρση των μέτρων και εκλογές υπό διεθνή παρακολούθηση. Οι σύμβουλοί σου προειδοποιούν: δεν θα μπορείς να ορίσεις το αποτέλεσμα. Μπορεί να εκλεγεί κυβέρνηση που δεν θα είναι φιλική προς τις ΗΠΑ.',i:'Αυτή είναι η μόνη διαδρομή στην οποία η κουβανική ηγεσία αποχωρεί. Η επιτυχία εξαρτάται από την αποδοχή μιας ανεξάρτητης πολιτικής διαδικασίας.',o:[
+  {label:'Υπογράφεις. Δέχεσαι ελεύθερες εκλογές και δεν προεξοφλείς το αποτέλεσμά τους.',hint:'Η σημερινή ηγεσία αποχωρεί. Η μετάβαση επιτηρείται διεθνώς.',result:'Η συμφωνία υπογράφεται. Η παλιά ηγεσία αποχωρεί και σχηματίζεται μεταβατική αρχή. Η αλλαγή εξουσίας επιτυγχάνεται με πολιτική συμφωνία — όχι με κατοχή.',delta:{stability:-24,allies:7,cost:2,crisis:-15},next:'end',style:'diplomat',flag:'elections'},
+  {label:'Ακυρώνεις τη συμφωνία και ζητάς αμερικανικό έλεγχο της μετάβασης.',hint:'Η μοναδική ευκαιρία χάνεται.',result:'Η κουβανική αντιπροσωπεία αποχωρεί. Η Αβάνα καταγγέλλει ότι η Ουάσιγκτον δεν επιδίωκε εκλογές αλλά υποταγή.',delta:{stability:18,allies:-16,cost:15,crisis:17},next:'E',style:'occupation'},
+  {label:'Κρατάς την απειλή νέας επίθεσης πάνω από το τραπέζι.',hint:'Η συμφωνία δεν επιβιώνει χωρίς εμπιστοσύνη.',result:'Οι εγγυήσεις ακυρώνονται και οι συνομιλίες παγώνουν. Η κουβανική ηγεσία παραμένει στην εξουσία.',delta:{stability:14,allies:-13,cost:10,crisis:12},next:'E',style:'hawk'}]},
+ K:{h:'22:10 · ΤΟ ΚΟΣΤΟΣ ΤΗΣ ΚΛΙΜΑΚΩΣΗΣ',k:'ΣΤΡΑΤΗΓΙΚΟ ΤΕΛΜΑ',t:'Η ισχύς δεν έγινε πολιτική νίκη',x:'Η επιχείρηση έχει ξεπεράσει τον αρχικό σχεδιασμό της. Η κουβανική ηγεσία εξακολουθεί να υπάρχει, οι σύμμαχοι ζητούν απομάκρυνση και το Κογκρέσο απαιτεί χρονοδιάγραμμα. Οι στρατηγοί μπορούν να συνεχίσουν την πίεση· κανείς, όμως, δεν μπορεί να εγγυηθεί ότι αυτή θα παράγει πολιτικό αποτέλεσμα.',i:'Η αποστολή δεν έχει πλέον σαφή τελική κατάσταση. Κάθε νέα κλιμάκωση αυξάνει το κόστος χωρίς να εξασφαλίζει ανατροπή.',o:[
+  {label:'Δίνεις εντολή αποχώρησης και ζητάς συμφωνία κατάπαυσης πυρός.',hint:'Περιορίζεις τη ζημιά· η κουβανική ηγεσία παραμένει.',result:'Αρχίζουν δύσκολες συνομιλίες για την αποχώρηση. Η κυβέρνηση της Κούβας επιβιώνει και παρουσιάζει την έκβαση ως στρατηγική ήττα των ΗΠΑ.',delta:{stability:3,allies:8,cost:4,crisis:-8},next:'V',style:'pragmatic'},
+  {label:'Ανακοινώνεις διεύρυνση της επιχείρησης.',hint:'Η κρίση περνά σε ανεξέλεγκτη φάση.',result:'Οι σύμμαχοι απομακρύνονται ακόμη περισσότερο. Η αμερικανική κυβέρνηση βρίσκεται αντιμέτωπη με μια σύγκρουση χωρίς σαφή ημερομηνία λήξης.',delta:{stability:8,allies:-17,cost:20,crisis:18},next:'E',style:'hawk'}]},
+ V:{h:'ΕΠΟΜΕΝΗ ΗΜΕΡΑ · ΟΥΑΣΙΓΚΤΟΝ',k:'Η ΕΞΟΔΟΣ',t:'Η Αβάνα παραμένει όρθια',x:'Το στρατιωτικό σκέλος σταματά ή περιορίζεται. Η κουβανική κυβέρνηση εξακολουθεί να βρίσκεται στην εξουσία. Στο εσωτερικό των ΗΠΑ ανοίγει η συζήτηση για το κόστος, τη νομιμότητα και το αν υπήρχε εξαρχής ρεαλιστικό σχέδιο για την επόμενη ημέρα.',i:'Μπορείς να επιλέξεις τον τρόπο με τον οποίο θα κλείσει η κρίση. Δεν μπορείς, όμως, να παρουσιάσεις την επιβίωση της κουβανικής ηγεσίας ως ανατροπή της.',o:[
+  {label:'Ανακοινώνεις αποχώρηση με διεθνείς εγγυήσεις.',hint:'Η κρίση αποκλιμακώνεται χωρίς αλλαγή καθεστώτος.',result:'Οι ΗΠΑ αποχωρούν. Η κουβανική ηγεσία παραμένει και η περιφερειακή ένταση υποχωρεί αργά.',delta:{stability:2,allies:7,cost:1,crisis:-8},next:'E',style:'pragmatic'},
+  {label:'Επιμένεις μέχρι να ανατραπεί η κυβέρνηση.',hint:'Η σύγκρουση παρατείνεται χωρίς εγγυημένο αποτέλεσμα.',result:'Η άρνηση εξόδου βαθαίνει το αδιέξοδο. Η κουβανική ηγεσία παραμένει και το κόστος αυξάνεται.',delta:{stability:8,allies:-10,cost:14,crisis:12},next:'E',style:'hawk'},
+  {label:'Παρουσιάζεις την αποχώρηση ως νίκη.',hint:'Η επικοινωνιακή διαχείριση δεν αλλάζει τα γεγονότα.',result:'Η δήλωση προκαλεί ειρωνικά πρωτοσέλιδα. Η κυβέρνηση της Κούβας παραμένει στην εξουσία και ο αρχικός στόχος δεν επιτεύχθηκε.',delta:{stability:2,allies:-3,cost:0,crisis:0},next:'E',style:'pragmatic'}]},
+ E:{h:'06:30 · ΤΟ ΞΗΜΕΡΩΜΑ',k:'Ο ΑΠΟΛΟΓΙΣΜΟΣ',t:'Η κυβέρνηση της Κούβας επιβίωσε',x:'Η κρίση κλείνει χωρίς αλλαγή καθεστώτος. Η αμερικανική στρατιωτική υπεροχή δεν πέτυχε τον πολιτικό έλεγχο της χώρας. Η Ουάσιγκτον καλείται να εξηγήσει το κόστος, τις απώλειες κύρους και την απουσία βιώσιμης λύσης για την επόμενη ημέρα.',i:'Η αποτυχία του αρχικού στόχου δεν σημαίνει ότι όλες οι αποφάσεις είχαν το ίδιο τίμημα. Οι δείκτες καταγράφουν πόσο περιόρισες τη ζημιά.',o:[
+  {label:'Αναλαμβάνεις δημόσια την ευθύνη και ζητάς διεθνή διάσκεψη.',hint:'Δεν αλλάζει η έκβαση, αλλά περιορίζει τη διπλωματική ζημιά.',result:'Η Ουάσιγκτον παραδέχεται ότι ο στόχος της ανατροπής δεν επιτεύχθηκε. Η κουβανική ηγεσία παραμένει.',delta:{stability:0,allies:5,cost:0,crisis:-3},next:'end',style:'pragmatic'},
+  {label:'Ανακοινώνεις ότι η αποστολή ολοκληρώθηκε επιτυχώς.',hint:'Η πραγματικότητα δεν ακολουθεί την ανακοίνωση.',result:'Οι εικόνες από την Αβάνα διαψεύδουν τη δήλωση. Η κυβέρνηση της Κούβας παραμένει στην εξουσία.',delta:{stability:0,allies:-5,cost:0,crisis:0},next:'end',style:'hawk'}]}};
+var CH={
+ hawk:[
+  'Ο ΑΔΙΑΛΛΑΚΤΟΣ',
+  'Επέλεξες την κλιμάκωση όταν η διπλωματία έμοιαζε να οδηγεί σε αδιέξοδο.'
+],
+
+diplomat:[
+  'Ο ΑΡΧΙΤΕΚΤΟΝΑΣ ΤΗΣ ΜΕΤΑΒΑΣΗΣ',
+  'Κατάλαβες ότι η στρατιωτική υπεροχή δεν αρκεί. Πέτυχες εκεί όπου τα όπλα δεν μπορούσαν να δώσουν τη λύση.'
+],
+
+blockade:[
+  'Ο ΑΠΟΤΥΧΗΜΕΝΟΣ ΠΟΛΙΟΡΚΗΤΗΣ',
+  'Πίστεψες ότι η ασφυκτική πίεση θα λύγιζε την Αβάνα. Τελικά, το οικονομικό και πολιτικό κόστος επέστρεψε στην Ουάσιγκτον.'
+],
+
+occupation:[
+  'Ο ΚΑΤΑ ΦΑΝΤΑΣΙΑΝ ΚΑΤΑΚΤΗΤΗΣ',
+  'Μπέρδεψες την εισβολή με τη νίκη. Η κατάκτηση του εδάφους αποδείχθηκε πολύ ευκολότερη από τον έλεγχο της επόμενης ημέρας.'
+],
+
+pragmatic:[
+  'Ο ΡΕΑΛΙΣΤΗΣ ΤΗΣ ΑΠΟΧΩΡΗΣΗΣ',
+  'Αναγνώρισες εγκαίρως το αδιέξοδο και επέλεξες να περιορίσεις τη ζημιά, αντί να θυσιάσεις περισσότερα για έναν ανέφικτο στόχο.'
+]
+};
+var S;
+function go(id){
+ if(id==='end')return end();
+ var n=N[id];if(!n)return end();
+ S.current=id;scene(id,n.h);dash();
+ el('div','over K',n.k||'ΚΡΙΣΙΜΗ ΑΠΟΦΑΣΗ');el('h2','',n.t);el('p','',n.x);
+ if(n.i)el('p','intel','ΕΝΗΜΕΡΩΣΗ: '+n.i);
+ var box=el('div','ch');
+ n.o.forEach(function(o,i){var b=btn('','choice',function(){choose(o)},box);el('span','no',String(i+1),b);var w=el('span','',o.label,b);if(o.hint)el('small','',o.hint,w)});
+ top();
+}
+function choose(o){
+ var before={stability:S.stability,allies:S.allies,cost:S.cost,crisis:S.crisis};
+ S.n++;
+ Object.keys(o.delta||{}).forEach(function(k){S[k]=cl(S[k]+o.delta[k])});
+ if(o.flag)S.f[o.flag]=true;
+ S.p[o.style||'pragmatic']=(S.p[o.style||'pragmatic']||0)+1;
+ S.history.push(o.label);
+ if((o.delta&&((o.delta.cost||0)>=15||(o.delta.crisis||0)>=15)))hit();
+ bd.innerHTML='';
+ el('div','over K','Η ΣΥΝΕΠΕΙΑ ΤΗΣ ΑΠΟΦΑΣΗΣ');el('h2','',o.label);el('p','',o.result);
+ var lines=[];[['Αντοχή ηγεσίας','stability'],['Στήριξη συμμάχων','allies'],['Κόστος ΗΠΑ','cost'],['Ανθρωπιστική πίεση','crisis']].forEach(function(x){var d=S[x[1]]-before[x[1]];if(d)lines.push(x[0]+' '+signed(d))});
+ if(lines.length)el('p','intel',lines.join(' · '));
+ btn('ΣΥΝΕΧΕΙΑ','btn',function(){go(o.next)});dash();top();
+}
+function end(){
+ var win=!!(S.f.window&&S.f.transition&&S.f.elections);
+ var profile='pragmatic',best=-1;Object.keys(S.p).forEach(function(k){if(S.p[k]>best){best=S.p[k];profile=k}});
+ var score=cl(Math.round(100-(S.cost*.32+S.crisis*.34+(100-S.allies)*.20+S.stability*.14)));
+ scene(win?'T':'E',win?'ΤΕΛΙΚΟ ΑΝΑΚΟΙΝΩΘΕΝ · 19:40':'06:30 · ΤΟ ΞΗΜΕΡΩΜΑ');dash();
+ el('div','over K','ΤΟ ΤΕΛΙΚΟ ΑΠΟΤΕΛΕΣΜΑ');
+ el('h2','',win?'Η ΑΛΛΑΓΗ ΕΞΟΥΣΙΑΣ ΕΠΙΤΕΥΧΘΗΚΕ':'Η ΑΝΑΤΡΟΠΗ ΑΠΕΤΥΧΕ');
+ el('p','',win?'Η παλιά κουβανική ηγεσία αποχωρεί έπειτα από συμφωνία. Σχηματίζεται μεταβατική αρχή και η εκλογική διαδικασία τίθεται υπό διεθνή παρακολούθηση. Η αλλαγή καθεστώτος επιτυγχάνεται μόνο επειδή αποδέχθηκες ότι δεν θα ελέγχεις την επόμενη κυβέρνηση. Δεν πρόκειται για στρατιωτική κατάκτηση, αλλά για πολιτική μετάβαση.':'Η κουβανική ηγεσία παραμένει στην εξουσία. Παρά τη στρατιωτική πίεση, ο δηλωμένος στόχος της ανατροπής δεν επιτεύχθηκε. Η Ουάσιγκτον πληρώνει με πολιτικό και οικονομικό κόστος, ενώ η επόμενη ημέρα παραμένει αβέβαιη.');
+ el('div','resultline K',win?'ΜΟΝΑΔΙΚΗ ΕΠΙΤΥΧΗΣ ΕΚΒΑΣΗ · ΣΥΜΦΩΝΗΜΕΝΗ ΜΕΤΑΒΑΣΗ':'ΑΠΟΤΥΧΙΑ ΣΤΡΑΤΗΓΙΚΟΥ ΣΤΟΧΟΥ · Η ΚΥΒΕΡΝΗΣΗ ΕΠΙΒΙΩΝΕΙ');
+ el('div','over K','ΤΟ ΠΡΟΦΙΛ ΣΟΥ');el('h2','',CH[profile][0]);el('p','',CH[profile][1]+'\n\nΒαθμός διαχείρισης: '+score+'/100. Ο δείκτης αποτυπώνει το συνολικό πολιτικό, διπλωματικό και ανθρωπιστικό κόστος — όχι τη στρατιωτική ισχύ.');
+ el('p','intel','Αντοχή κουβανικής ηγεσίας: '+S.stability+'/100 · Στήριξη συμμάχων: '+S.allies+'/100 · Κόστος ΗΠΑ: '+S.cost+'/100 · Ανθρωπιστική πίεση: '+S.crisis+'/100.');
+ var c=el('canvas');c.width=1080;c.height=1350;var g=c.getContext('2d');
+ var gr=g.createLinearGradient(0,0,1080,1350);gr.addColorStop(0,'#1b2b36');gr.addColorStop(.55,'#0b151e');gr.addColorStop(1,'#050a10');g.fillStyle=gr;g.fillRect(0,0,1080,1350);
+ g.strokeStyle='#ffb33f30';g.lineWidth=2;for(var r=1;r<6;r++){g.beginPath();g.arc(860,320,r*76,0,7);g.stroke()}
+ function w(t,y,z,col){g.fillStyle=col||'#fff';g.font='bold '+z+'px Arial';var l='';String(t).split(' ').forEach(function(x){if(g.measureText(l+x).width>920&&l){g.fillText(l,80,y);y+=z*1.28;l=''}l+=x+' '});g.fillText(l,80,y)}
+ w('iEpikaira',100,32,'#d9bb84');w('ΚΡΙΣΗ ΣΤΗΝ ΚΟΥΒΑ',235,66);w(win?'ΑΛΛΑΓΗ ΕΞΟΥΣΙΑΣ':'Η ΑΝΑΤΡΟΠΗ ΑΠΕΤΥΧΕ',430,66,win?'#f0d39a':'#ff8585');w(CH[profile][0],600,42,'#e6c88f');w(score+'/100',830,125);w('ΣΥΜΜΑΧΟΙ '+S.allies+' · ΚΟΣΤΟΣ '+S.cost,1010,38,'#c4cdd2');w('ΑΝΘΡΩΠΙΣΤΙΚΗ ΠΙΕΣΗ '+S.crisis,1090,38,'#c4cdd2');w('Η ισχύς δεν εγγυάται πολιτικό αποτέλεσμα.',1240,34,'#d9bb84');
+ btn('ΛΗΨΗ ΚΑΡΤΑΣ','btn',function(){var a=document.createElement('a');a.download='iepikaira-kouva-apologismos.png';a.href=c.toDataURL('image/png');root.appendChild(a);a.click();a.remove()});
+ var u=encodeURIComponent(location.href),t=encodeURIComponent('Στο σενάριο iEpikaira για την κρίση στην Κούβα: '+(win?'πέτυχα συμφωνημένη αλλαγή εξουσίας':'η κουβανική ηγεσία επιβίωσε')+' · '+score+'/100. Εσύ τι θα αποφάσιζες; ');
+ [['WhatsApp','https://wa.me/?text='+t+u],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+u],['X','https://twitter.com/intent/tweet?text='+t+'&url='+u]].forEach(function(s){var a=el('a','btn alt',s[0]);a.href=s[1];a.target='_blank';a.rel='noopener'});
+ el('br');btn('ΠΑΙΞΕ ΞΑΝΑ · ΑΛΛΑΞΕ ΤΗΝ ΙΣΤΟΡΙΑ','btn',intro);top();
+}
+function intro(){
+ S={stability:82,allies:55,cost:8,crisis:18,n:0,f:{},p:{},history:[]};
+ dash();scene('s','ΚΑΡΑΪΒΙΚΗ · ΠΡΙΝ ΑΠΟ ΤΗΝ ΕΠΟΜΕΝΗ ΕΝΤΟΛΗ');
+ el('div','over K','ΕΙΣΑΙ Ο ΠΡΟΕΔΡΟΣ ΤΩΝ ΗΝΩΜΕΝΩΝ ΠΟΛΙΤΕΙΩΝ');
+ el('h2','','Μια επίθεση. Πολλές συνέπειες.');
+ el('p','','Η αμερικανική επίθεση στην Κούβα έχει μόλις αρχίσει. Η πρώτη στρατιωτική εικόνα δεν είναι η τελική πολιτική εικόνα. Κάθε επιλογή σου μεταβάλλει την αντοχή της κουβανικής ηγεσίας, τη στήριξη των συμμάχων, το κόστος για τις ΗΠΑ και την ανθρωπιστική πίεση.\n\nΟι περισσότερες επιλογές καταλήγουν σε αποτυχία του στόχου ανατροπής. Μόνο μία οδηγεί σε αλλαγή εξουσίας — και δεν είναι μέσω της εισβολής και κατοχής.');
+ btn('ΜΠΑΙΝΕΙΣ ΣΤΗΝ ΑΙΘΟΥΣΑ ΕΠΙΧΕΙΡΗΣΕΩΝ','btn',function(){sound(true);go('s')});
+}
+function sound(on){
+ if(!au.getAttribute('src'))au.src=CFG.audio;
+ function lab(x){snd.textContent=x}
+ if(on){au.volume=.48;au.play().then(function(){lab('🔊 Ήχος')}).catch(function(){lab('🔇 Ήχος')})}else{au.pause();lab('🔇 Ήχος')}
+}
+snd.onclick=function(){sound(au.paused)};
+intro();
+})();
+</script>
+</div>
